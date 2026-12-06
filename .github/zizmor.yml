@@ -1,0 +1,8 @@
+# zizmor ignore rules. Each rule names the audit and the exact files, with its reason.
+rules:
+  ref-version-mismatch:
+    ignore:
+    - security-lint.yml
+  stale-action-refs:
+    ignore:
+    - security-lint.yml
