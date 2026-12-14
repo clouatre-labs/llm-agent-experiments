@@ -1,0 +1,7 @@
+version = 1
+
+[[annotations]]
+path = [".github/renovate.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2026 aptu-github-app Contributors"
+SPDX-License-Identifier = "Apache-2.0"
