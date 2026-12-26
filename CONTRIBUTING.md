@@ -12,6 +12,19 @@ Thank you for considering contributing to our projects!
 6. **Keep PRs focused** - One logical change per PR (aim for 100-300 lines)
 7. **Document your changes** - Update README/docs if needed
 
+## Issue and PR Templates
+
+Templates live only in [clouatre-labs/.github](https://github.com/clouatre-labs/.github) and every repository inherits them. GitHub fills them in when you open an issue or pull request in the browser. From the command line, read them with `gh repo view --json issueTemplates,pullRequestTemplates`, because `--body` and `--body-file` apply no template.
+
+## Experiment Data Checks
+
+Before opening a pull request that touches `experiments/`:
+
+- Every JSON data file validates with `jq empty`
+- Session counts match the protocol: `ls experiments/*/sessions/ | wc -l`
+- Session files follow the `scout-run-NN.json` naming convention (two digits, zero-padded)
+- No `raw/` conversation logs are committed; document any gap in the README
+
 ## Commit Signing and Merge Strategy
 
 All repositories in this organization enforce signed commits via
