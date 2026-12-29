@@ -1,7 +1,7 @@
 ---
 name: Bug
 about: Something is broken or behaves unexpectedly
-labels: bug
+labels: fix
 ---
 
 ## Problem
